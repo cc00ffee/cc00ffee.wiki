@@ -3,7 +3,7 @@
 Episode | Time | Scene | Color | Technique | Correspondences | Science/Art | Meaning | Organ | Symbols
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 1.Telemachus | 8:00 | Tower | Gold, White | Narrative (young) | Stephen = Telemachus, Buck = Antinous, Milkwoman = Mentor | Theology | Dispossessed son in struggle | None | Hamlet, Ireland, Heir
-
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
 2. Nestor | 10:00 | School | Brown | Catechism (personal) | Deasy = Nestor, Stephen = Telemachus, Sargent = Pisistratus, Mrs. O'Shea = Helen | History | Wisdom of the Old World | None | Horse, Ulster, Woman, Common Sense
 3. Proteus | 11:00 | Strand | Blue, Green | Monologue (male) | Primal Matter = Proteus, Kevin Egan = Menelaus, Cocklepickers = magapenthes | Philology | Prima materia | None | Word, Tide, Evolution, Metamorphosis
 4. Calypso | 8:00 | House | Orange | Narrative (mature) | Mr. Bloom = Ulysses, Molly Bloom = Calypso, Penelope, The Nymph = Calypso, Zion = Ithaca | Mythology, Economics | The departing wayfarer | Kidneys | Exile, family, Nymph, Israel, vagina
