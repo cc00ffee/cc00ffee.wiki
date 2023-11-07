@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment-->
+
 
 Episode | Time | Scene | Color | Technique | Correspondences | Science/Art | Meaning | Organ | Symbols
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -22,7 +20,3 @@ Episode | Time | Scene | Color | Technique | Correspondences | Science/Art | Mea
 16. Eumaeus | 1:00 | Shelter | None | Narrative (old) | Skin the Goat = Eumaeus, Sailor = Ulysses Pseudangelos, Corley - Melanthius | Navigation | The ambush at home | Nerves | Sailors
 17. Ithaca | 2:00 | House | Starry, Milky | Catechism (impersonal) | Boylan = Eurymachus, Scruples = Suitors, Reason = Bow | Science | The armed hope | Skeleton | Comets
 18. Penelope | ∞ | Bed | Starry, Milky, Dawn | Monologue (female) | Earth = Penelope, Movement = Web | None | The past sleeps | Fat | Earth
-
-<!--EndFragment-->
-</body>
-</html>
