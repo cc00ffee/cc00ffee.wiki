@@ -64,6 +64,8 @@
 # 11
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/927d712a-c0ba-4c88-8b38-1853588abab0)
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/68697665-b3c2-4d02-9504-136d017ca55a)
+![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/4cc6088f-f271-43bf-baf5-113872296149)
+![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/9e0554f2-47c4-49e9-b870-a5e7f7d32351)
 
 # 12
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/b02c4c99-ef79-483c-91b0-6a0262000c7f)
@@ -78,8 +80,8 @@
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/92a261d3-ed88-4636-944d-3e01066540b6)
 
 # 14
+![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/fc2af47a-2b16-4f3a-8af1-af97dfddee8e)
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/261d355d-e12f-4b31-ae83-29a73fd66332)
-![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/c602fdff-99d1-464c-a539-67278d9bcaf4)
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/b5a57c41-7115-47a3-b6c4-3d991357ed74)
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/2aa1cf98-1506-48ac-9212-650dd63cff8e)
 
@@ -92,13 +94,15 @@
 # 16
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/13f130b3-3ade-478f-bd27-40e30c0623e6)
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/950cf41d-cdf1-45f8-a934-9d9b6c725cf6)
-![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/fd6c3550-ffdd-4fe6-b758-218e7a12214e)
-![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/19693607-7aad-4a52-90a9-44677da82e2a)
+![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/17371b29-f413-468f-a0bd-398f31220870)
+![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/99ae3dfb-080a-42c1-ab3e-0359fc5940d4)
+
 
 # 17
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/e6798851-4c09-46fb-9408-1b734ed75647)
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/bf086610-0bff-4cd1-b6b2-58def94dbb85)
-
+![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/fd6c3550-ffdd-4fe6-b758-218e7a12214e)
+![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/19693607-7aad-4a52-90a9-44677da82e2a)
 
 # 18
 ![image](https://github.com/cc00ffee/cc00ffee/assets/32961173/9408d02c-477d-4319-90f3-7b031b9a266e)
